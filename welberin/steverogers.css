@@ -1,8 +1,8 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #faf6ea;
-  color: #183e34;
+  background-color: beige;
+  color: darkgreen;
 }
 
 header {
@@ -17,7 +17,8 @@ header strong {
 }
 
 a {
-  color: #183e34;
+  color: darkgreen;
+  text-decoration: none;
 }
 
 header a {
@@ -26,17 +27,21 @@ header a {
 
 .hero {
   padding: 50px 20px;
-  background-color: #285344;
+  background-color: darkgreen;
   background-image: url("hero.jpg");
   background-size: cover;
-  background-position: center;
+  background-position: center bottom;
 }
 
 .intro {
   max-width: 300px;
   padding: 20px;
-  background-color: #183e34;
   color: white;
+}
+
+.intro h1,
+.intro p {
+  text-shadow: 1px 1px 3px black;
 }
 
 h1 {
@@ -47,7 +52,7 @@ h1 {
 .button {
   display: inline-block;
   padding: 10px;
-  background-color: #ffdc91;
+  background-color: gold;
 }
 
 .shortcuts {
