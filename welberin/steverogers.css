@@ -64,7 +64,12 @@ h1 {
 }
 
 .info {
+  display: none;
   padding: 10px 20px;
+}
+
+.info:target {
+  display: block;
 }
 
 /* Tablet - 2 columns */
